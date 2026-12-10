@@ -1,0 +1,1 @@
+By December 2027, at least one autonomous AI agent will pay for a real purchase in Bitcoin over Lightning without human sign-off — yet most agent spending will still run on stablecoins, not BTC.
